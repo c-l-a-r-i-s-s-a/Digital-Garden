@@ -1,0 +1,1 @@
+Link: [✨️ How I framed my monitor ✨️ I get asked a lot how I did this, so he... | Monitor | TikTok](https://www.tiktok.com/@cozy.goblin.gaming/video/7297717600325307678)

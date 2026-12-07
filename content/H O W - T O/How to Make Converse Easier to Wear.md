@@ -1,0 +1,1 @@
+\- get elastic shoe laces for hgihtop converse to make them easier to slip on
