@@ -4,543 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "e28c0849ff9b5f31",
+        "id": "006811ad5c1530ed",
         "type": "tabs",
         "children": [
           {
-            "id": "8686f095b0f4e360",
+            "id": "00067957efb7d130",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Stickers.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "How to Stickers"
-            }
-          },
-          {
-            "id": "47b3562c211bd474",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Shirt Sun Print.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Shirt Sun Print"
-            }
-          },
-          {
-            "id": "cbbe50fa0ae90bb2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Stickers.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Stickers"
-            }
-          },
-          {
-            "id": "ea7b50ac00864174",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Stationery.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Stationery"
-            }
-          },
-          {
-            "id": "bcb91e6238f2d918",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Shirt Sun Print.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Shirt Sun Print"
-            }
-          },
-          {
-            "id": "80300c02d0563fdb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Fold a Regency Letter.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Fold a Regency Letter"
-            }
-          },
-          {
-            "id": "2e7d3f4fcc0bb495",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Monitor Decorative Frame.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Monitor Decorative Frame"
-            }
-          },
-          {
-            "id": "4354a7c6e0bdd0e2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Decor.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Decor"
-            }
-          },
-          {
-            "id": "306d709ab47309a2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "T O O L S/Creative.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Creative"
-            }
-          },
-          {
-            "id": "49b6cc4cf54b0e6c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "T O O L S/Creative.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Creative"
-            }
-          },
-          {
-            "id": "144621124a3c21e8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing DIY.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing DIY"
-            }
-          },
-          {
-            "id": "933862686f04d36a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Fake a Crop Top.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Fake a Crop Top"
-            }
-          },
-          {
-            "id": "0dfbafe3794b19e9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing Hacks.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing Hacks"
-            }
-          },
-          {
-            "id": "2ac8c502819f7ea7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing DIY.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing DIY"
-            }
-          },
-          {
-            "id": "09349c44bec95951",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing Hacks.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing Hacks"
-            }
-          },
-          {
-            "id": "0a84bb486db3e9fa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing DIY.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing DIY"
-            }
-          },
-          {
-            "id": "116f14e0a8f7752a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing DIY.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing DIY"
-            }
-          },
-          {
-            "id": "26c4d0d946c81aca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Clothing Hacks.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Clothing Hacks"
-            }
-          },
-          {
-            "id": "87757a79b79e3d08",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Custom Hoops.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Custom Hoops"
-            }
-          },
-          {
-            "id": "8bf6302cfad99e10",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Prevent Pillow Acne.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Prevent Pillow Acne"
-            }
-          },
-          {
-            "id": "2ade12d45b8ff3b8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Skincare.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Skincare"
-            }
-          },
-          {
-            "id": "8cfead2842bf39d9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Scent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Scent"
-            }
-          },
-          {
-            "id": "38d45650b5a35e0d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Scent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Scent"
-            }
-          },
-          {
-            "id": "be5a8aa31c8aa42f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Prevent Eyeshadow Creasing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Prevent Eyeshadow Creasing"
-            }
-          },
-          {
-            "id": "341cf1bbd2c12f8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Makeup.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Makeup"
-            }
-          },
-          {
-            "id": "aa4c7e6c03caa628",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "H O W - T O/How to Fake a Crop Top.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "How to Fake a Crop Top"
-            }
-          },
-          {
-            "id": "349b0784d00409b3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Scent.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Scent"
-            }
-          },
-          {
-            "id": "0c13f23b34488d71",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "4e25f8b95ec81c95",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "0e63791042df2119",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Stationery.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Stationery"
-            }
-          },
-          {
-            "id": "657c28f5fd8f1c27",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "ccebcc2b0b10f31f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "25edcdec95913675",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "0f327636f5608ff9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "ed81745298b710d8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "I N D E X E S/Cleaning.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cleaning"
-            }
-          },
-          {
-            "id": "faff2da6eea93843",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Bl;ah.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bl;ah"
-            }
-          },
-          {
-            "id": "4927de2826be9386",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "5714572a53b00d10",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 37
+        ]
       }
     ],
     "direction": "vertical"
@@ -707,40 +184,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "5714572a53b00d10",
+  "active": "00067957efb7d130",
   "lastOpenFiles": [
-    "quartz.md",
-    "Untitled.md",
-    "Templates/Template.md",
-    "index.md",
-    "Templates",
-    "I N D E X E S/Stationery.md",
-    "Index/Bl;ah.md",
-    "I N D E X E S/Cleaning.md",
-    "Index",
-    "I N D E X E S/Clothing Hacks.md",
-    "H O W - T O/How to Dust Ceiling Fans.md",
-    "H O W - T O/How to Clean a Shower.md",
-    "H O W - T O/How to Clean a Shower Curtain.md",
-    "H O W - T O/How to Clean a Book Shelf.md",
-    "H O W - T O/How to Deep Clean.md",
-    "H O W - T O/How to Clean a Mirror.md",
-    "H O W - T O/How to Clean a Room.md",
     "I N D E X E S/Scent.md",
-    "H O W - T O/How to Smell Good All Day.md",
-    "H O W - T O/How to Fake a Crop Top.md",
-    "I N D E X E S/Skincare.md",
-    "H O W - T O/How to Exfoliate Lips.md",
-    "I N D E X E S/Makeup.md",
-    "H O W - T O/How to Prevent Eyeshadow Creasing.md",
-    "H O W - T O/How to Prevent Body Odor.md",
-    "Scent.md",
-    "H O W - T O/How to Room Spray.md",
+    "H O W - T O/How to Make House Smell Nice.md",
+    "H O W - T O/How to Dust Ceiling Fans.md",
+    "I N D E X E S/Cleaning.md",
+    "H O W - T O/How to Clean a Book Shelf.md",
+    "I N D E X E S/Hair.md",
+    "H O W - T O/How to Wash Knit and Crochet.md",
+    "H O W - T O/How to Recycle Electronics.md",
+    "H O W - T O/How to Book Cheaper Flights.md",
+    "I N D E X E S/Maintenance.md",
+    "T O O L S/Life.md",
+    "H O W - T O/How to Get a Passport.md",
+    "H O W - T O/How to Recycle Old Clothes.md",
+    "quartz.md",
+    "N O T E S/Clothing and Style Names.md",
+    "().md",
+    "[tundra.md",
+    "I N D E X E S/Life Skills.md",
+    "T O O L S/Hobby.md",
+    "T O O L S/Technology.md",
+    "T O O L S/Creative.md",
+    "H O W - T O/How to Pest Control.md",
+    "I N D E X E S/Traveling.md",
+    "I N S P I R A T I O N/Hairstyle Tutorials.md",
     "H O W - T O/How to Prevent Pillow Acne.md",
+    "4d79d82a6c560e63385f3bc921447343.mp4",
+    "fairy_hair.mp4",
+    "f131ce78245f0f4d611e00f0c1390f8f.mp4",
+    "bbd2225cb3a5a94cc059a126a24ff35a.mp4",
+    "a3b2691d20f7ec3adc794078b906e384.mp4",
+    "98a83250a7ef807ef15d210fc11cd0a6.mp4",
+    "H O W - T O/How to Listen to Your Hair.md",
+    "Templates",
+    "Index",
     "T O O L S",
-    "N O T E S",
-    "I N D E X E S",
-    "I N S P I R A T I O N",
-    "H O W - T O"
+    "N O T E S"
   ]
 }

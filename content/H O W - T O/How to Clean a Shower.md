@@ -5,4 +5,8 @@ Works best in dark room, rinse well afterward with warm water
 - **Rinse it off with water.** Finally, rinse your entire shower with warm water and dry the surfaces with a new towel to prevent water spots.
 
 
+For the shower head:
+* Fill a large zip lock bag with vinegar and use a rubber band to hold it over shower head. Let sit for at least 30 minutes. Brush off.
+
+
 See More: [[Cleaning]]
