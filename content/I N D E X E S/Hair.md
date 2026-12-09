@@ -2,6 +2,8 @@
 title: Hair
 draft: false
 ---
+[[Hairstyle Tutorials]]
+
 Decorative
 [[How to Hair Glitter]]
 [[Hairstyle Tutorials]]

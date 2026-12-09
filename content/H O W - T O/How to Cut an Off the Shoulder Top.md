@@ -1,0 +1,1 @@
+![[How to cut off shoulder.mp4]]See More: [[Clothing DIY]]

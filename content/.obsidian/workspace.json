@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "006811ad5c1530ed",
+        "id": "80039b88faff24e2",
         "type": "tabs",
         "children": [
           {
-            "id": "00067957efb7d130",
+            "id": "7405c34f89e9205c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "quartz.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "quartz"
             }
           }
         ]
@@ -184,43 +188,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "00067957efb7d130",
+  "active": "7405c34f89e9205c",
   "lastOpenFiles": [
-    "I N D E X E S/Scent.md",
-    "H O W - T O/How to Make House Smell Nice.md",
-    "H O W - T O/How to Dust Ceiling Fans.md",
-    "I N D E X E S/Cleaning.md",
-    "H O W - T O/How to Clean a Book Shelf.md",
-    "I N D E X E S/Hair.md",
-    "H O W - T O/How to Wash Knit and Crochet.md",
-    "H O W - T O/How to Recycle Electronics.md",
-    "H O W - T O/How to Book Cheaper Flights.md",
-    "I N D E X E S/Maintenance.md",
-    "T O O L S/Life.md",
-    "H O W - T O/How to Get a Passport.md",
-    "H O W - T O/How to Recycle Old Clothes.md",
-    "quartz.md",
-    "N O T E S/Clothing and Style Names.md",
-    "().md",
-    "[tundra.md",
-    "I N D E X E S/Life Skills.md",
-    "T O O L S/Hobby.md",
-    "T O O L S/Technology.md",
+    "H O W - T O/How to Cut an Off the Shoulder Top.md",
+    "H O W - T O/How to Custom Hoops.md",
+    "Templates/Template.md",
+    "Videos",
+    "I N S P I R A T I O N/Makeup Tutorials.md",
     "T O O L S/Creative.md",
-    "H O W - T O/How to Pest Control.md",
-    "I N D E X E S/Traveling.md",
-    "I N S P I R A T I O N/Hairstyle Tutorials.md",
-    "H O W - T O/How to Prevent Pillow Acne.md",
-    "4d79d82a6c560e63385f3bc921447343.mp4",
-    "fairy_hair.mp4",
-    "f131ce78245f0f4d611e00f0c1390f8f.mp4",
-    "bbd2225cb3a5a94cc059a126a24ff35a.mp4",
-    "a3b2691d20f7ec3adc794078b906e384.mp4",
-    "98a83250a7ef807ef15d210fc11cd0a6.mp4",
-    "H O W - T O/How to Listen to Your Hair.md",
-    "Templates",
-    "Index",
-    "T O O L S",
-    "N O T E S"
+    "H O W - T O/How to Monitor Decorative Frame.md",
+    "H O W - T O/How to Wrap a Bouquet.md",
+    "H O W - T O/How to Make a Stamp.md",
+    "I N D E X E S/Crafts.md",
+    "I N D E X E S/Decor.md",
+    "H O W - T O/How to Cyanotype Shirts.md",
+    "H O W - T O/How to Stickers.md",
+    "I N D E X E S/Clothing DIY.md",
+    "H O W - T O/How to Take in Pants Waist.md",
+    "H O W - T O/How to Make Tank Top Corset.md",
+    "H O W - T O/How to Bleach Design Clothing.md",
+    "H O W - T O/How to Paint Clothing.md",
+    "H O W - T O/How to Faux Hem Pants.md",
+    "Videos/Clothing hack pants hem not go under shoe.mp4",
+    "I N D E X E S/Clothing Hacks.md",
+    "Untitled.md",
+    "H O W - T O/How to Keep a Shirt Off the Shoulder.md",
+    "Videos/How to keep off the shoulder.mp4",
+    "H O W - T O/How to Make a Ribbon Necklace.md",
+    "Videos/Ribbon necklace.mp4",
+    "H O W - T O/How to Sun Print Shirt.md",
+    "H O W - T O/How to Tie a Bikini for Big Boobs.md",
+    "index.md",
+    "Videos/Sun print shirt.mp4",
+    "Videos/Tank top corset.mp4",
+    "Videos/How to paint shirt stencil.mp4",
+    "Videos/Shirt bleaching.mp4",
+    "H O W - T O/How to Book Cheaper Flights.md",
+    "Videos/Gem stockings.mp4",
+    "Videos/How to tape boobs.mp4"
   ]
 }
